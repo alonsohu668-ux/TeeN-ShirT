@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeeN-ShirT | Anime Style Custom T-Shirts</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👕</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#/" class="nav-logo">
+                <span class="logo-icon">👕</span>
+                <span class="logo-text">TeeN-ShirT</span>
+            </a>
+            <div class="nav-links">
+                <a href="#/" class="nav-link" data-route="/" data-i18n="nav_customize">Customize</a>
+                <a href="#/shop" class="nav-link" data-route="/shop" data-i18n="nav_shop">Shop</a>
+                <a href="#/cart" class="nav-link cart-btn" data-i18n="nav_cart">Cart</a>
+                <span class="cart-badge" id="cartBadge">0</span>
+            </div>
+            <div class="lang-selector" id="langSelector">
+                <button class="lang-btn" id="langBtn">
+                    <span class="lang-flag" id="langFlag">🌐</span>
+                    <span class="lang-code" id="langCode">EN</span>
+                    <svg class="lang-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+                <div class="lang-dropdown" id="langDropdown">
+                    <button class="lang-option" data-lang="en">🇬🇧 English</button>
+                    <button class="lang-option" data-lang="es">🇪🇸 Español</button>
+                    <button class="lang-option" data-lang="fr">🇫🇷 Français</button>
+                    <button class="lang-option" data-lang="pt">🇵🇹 Português</button>
+                    <button class="lang-option" data-lang="it">🇮🇹 Italiano</button>
+                    <button class="lang-option" data-lang="de">🇩🇪 Deutsch</button>
+                    <button class="lang-option" data-lang="zh">🇨🇳 中文</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Container -->
+    <div class="page-container" id="pageContainer">
+        <!-- Customize Page -->
+        <div class="page" id="page-customize">
+            <div class="step-indicator" id="steps"></div>
+            <div class="customize-main">
+                <div class="panels">
+                    <div class="upload-section">
+                        <div id="upload-panel"></div>
+                    </div>
+                    <div class="result-section">
+                        <div id="result-panel"></div>
+                    </div>
+                </div>
+                <div id="style-selector"></div>
+                <div id="variations-section"></div>
+                <div id="next-step"></div>
+            </div>
+        </div>
+
+        <!-- Shop Page -->
+        <div class="page" id="page-shop">
+            <div class="shop-header">
+                <h2 id="shop-title"></h2>
+                <select id="shop-sort"></select>
+            </div>
+            <div class="products-grid" id="products-grid"></div>
+        </div>
+
+        <!-- Cart Page -->
+        <div class="page" id="page-cart">
+            <div id="cart-content"></div>
+        </div>
+
+        <!-- Checkout Page -->
+        <div class="page" id="page-checkout">
+            <div id="checkout-content"></div>
+        </div>
+
+        <!-- Order Success Page -->
+        <div class="page" id="page-order-success">
+            <div id="order-success-content"></div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>

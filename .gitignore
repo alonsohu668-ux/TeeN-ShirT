@@ -1,0 +1,7 @@
+node_modules/
+uploads/*
+generated/*
+!uploads/.gitkeep
+!generated/.gitkeep
+*.log
+.DS_Store
